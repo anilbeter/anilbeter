@@ -17,11 +17,11 @@ Ankara, Türkiye
 
 ### Operations Research & Optimization
 
-- **[WIM Sensor Placement Optimization](https://github.com/anilbeter/wim-sensor-placement)** — Set Covering (0-1 ILP) model that places the minimum number of weigh-in-motion sensors needed to cover a national highway network. Solved in both GAMS/CPLEX and Python/Pyomo across three network scales. *Graduation project — academic paper and poster included.*
+- **[WIM Sensor Placement Optimization](https://github.com/anilbeter/WIM-Sensor-Placement-Optimization)** — Set Covering (0-1 ILP) model that places the minimum number of weigh-in-motion sensors needed to cover a national highway network. Solved in both GAMS/CPLEX and Python/Pyomo across three network scales. *Graduation project — academic paper and poster included.*
 
 - **[CVRP Solver & Benchmark Analysis](https://github.com/anilbeter/cvrp-solver)** — Capacitated vehicle routing solver built on OR-Tools with Guided Local Search, benchmarked against CVRPLIB instances from 31 to 392 customers. Includes capacity / fleet size / time limit sensitivity analyses and route plots.
 
-- **[Demand Forecasting & Inventory Optimization](https://github.com/anilbeter/demand-inventory-optimization)** — Two-stage system: a regression model (R² = 0.73) feeding a stochastic newsvendor LP solved with PuLP. Cuts realized inventory cost by ~41% compared to ordering on the raw forecast.
+- **[Demand Forecasting & Inventory Optimization](https://github.com/anilbeter/demand-forecasting-inventory-optimization)** — Two-stage system: a regression model (R² = 0.73) feeding a stochastic newsvendor LP solved with PuLP. Cuts realized inventory cost by ~41% compared to ordering on the raw forecast.
 
 ### Tools
 
@@ -77,6 +77,6 @@ systems — is a long-running hobby. Repos are pinned below.
 
 ---
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=anilbeter&theme=nord&hide_border=false&background=0B2545&ring=D97706&fire=D97706&currStreakLabel=D97706)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com?user=anilbeter&theme=nord&hide_border=false)](https://git.io/streak-stats)
 
 <sub>Committing since 2021.</sub>
