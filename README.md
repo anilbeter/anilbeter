@@ -10,16 +10,14 @@ Most of what I work on now is optimization: production planning, supply chain an
 
 ### Projects
 
-**[WIM Sensor Placement Optimization](https://github.com/anilbeter/wim-sensor-placement-optimization)**<br>
+**[WIM Sensor Placement Optimization](https://github.com/anilbeter/wim-sensor-placement-optimization)**
 My graduation project. Where should weigh-in-motion sensors go on Turkey's highways so that every heavy-truck route is covered at the lowest cost? I modeled it as a set covering problem (0-1 ILP) with slope, budget and critical-node constraints, and solved it in GAMS/CPLEX on three network sizes. The paper and the poster are in the repo.
 
-**[CVRP Solver](https://github.com/anilbeter/cvrp-solver)**<br>
+**[CVRP Solver](https://github.com/anilbeter/cvrp-solver)**
 A capacitated vehicle routing solver built on OR-Tools with Guided Local Search. I benchmarked it on CVRPLIB instances from 31 to 392 customers and ran sensitivity analyses on vehicle capacity, fleet size and time limit.
 
-**[Demand Forecasting & Inventory Optimization](https://github.com/anilbeter/demand-forecasting-inventory-optimization)**<br>
+**[Demand Forecasting & Inventory Optimization](https://github.com/anilbeter/demand-forecasting-inventory-optimization)**
 A regression model (R² = 0.73) predicts daily demand, and a newsvendor model in PuLP decides how much to order. Compared to simply ordering the forecast, it cuts inventory cost by about 41%.
-
-I also added the Turkish translation to Klei's [Finder's Feast](https://github.com/kleientertainment/FindersFeastLocale) event.
 
 ### Tools
 
