@@ -17,7 +17,7 @@ Ankara, Türkiye
 
 ### Operations Research & Optimization
 
-- **[WIM Sensor Placement Optimization](https://github.com/anilbeter/WIM-Sensor-Placement-Optimization)** — Set Covering (0-1 ILP) model that places the minimum number of weigh-in-motion sensors needed to cover a national highway network. Solved in both GAMS/CPLEX and Python/Pyomo across three network scales. *Graduation project — academic paper and poster included.*
+- **[WIM Sensor Placement Optimization](https://github.com/anilbeter/WIM-Sensor-Placement-Optimization)** — Set Covering (0-1 ILP) model that places the minimum number of weigh-in-motion sensors needed to cover a national highway network. Solved in GAMS/CPLEX across three network scales. *Graduation project — academic paper and poster included.*
 
 - **[CVRP Solver & Benchmark Analysis](https://github.com/anilbeter/cvrp-solver)** — Capacitated vehicle routing solver built on OR-Tools with Guided Local Search, benchmarked against CVRPLIB instances from 31 to 392 customers. Includes capacity / fleet size / time limit sensitivity analyses and route plots.
 
@@ -71,7 +71,7 @@ I got comfortable enough with code to bring it into engineering problems.
 [ManBags](https://manbags-anilbeter.netlify.app/)
 
 Game development in Unity and Godot — shaders, animation pipelines and gameplay
-systems — is a long-running hobby. Repos are pinned below.
+systems — is a long-running hobby.
 
 </details>
 
